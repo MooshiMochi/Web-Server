@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/MooshiMochi/Web-Server#readme",
   "dependencies": {
-    "express": "^4.19.2",
-    "ws": "^8.17.1"
+    "express": "^4.22.3",
+    "ws": "^8.23.1"
   }
 }
